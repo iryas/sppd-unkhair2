@@ -5,6 +5,7 @@
             <th>No</th>
             <th>Nomor SPPD</th>
             <th>Kegiatan SPPD</th>
+            <th>Tanggal SPPD</th>
             <th>Tanggal Berangkat/Kembali</th>
             <th>Tujuan</th>
             <th>Pegawai</th>
@@ -20,7 +21,8 @@
                 <td>{{ $loop->index + 1 }}</td>
                 <td>{{ $row->nomor_spd }}</td>
                 <td>{{ $row->kegiatan_spd }}</td>
-                <td>{{ tgl_indo($row->tanggal_berangakat, false) }} - {{ tgl_indo($row->tanggal_kembali, false) }}</td>
+                <td>{{ tgl_indo($row->tanggal_spd, false) }}</td>
+                <td>{{ tgl_indo($row->tanggal_berangakat, false) }} s/d {{ tgl_indo($row->tanggal_kembali, false) }}</td>
                 <td>{{ $row->tujuan }}</td>
                 <td>{{ $row->nama_pegawai }}</td>
                 <td>{{ $row->departemen->departemen ?? '-' }}</td>
