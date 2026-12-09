@@ -32,6 +32,8 @@ class SppdExport implements FromView
                 'app_surat_perjalanan_dinas.nomor_spd',
                 'app_surat_perjalanan_dinas.kegiatan_spd',
                 'app_surat_perjalanan_dinas.tanggal_spd',
+                'app_surat_perjalanan_dinas.tanggal_berangakat',
+                'app_surat_perjalanan_dinas.tanggal_kembali',
                 'app_surat_perjalanan_dinas.tujuan',
                 'app_surat_perjalanan_dinas.departemen_id',
                 'app_surat_perjalanan_dinas.kode_mak',

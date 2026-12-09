@@ -21,7 +21,7 @@ echo "==> [3/6] Update dependency (produksi, hemat memori)"
 COMPOSER_MEMORY_LIMIT=-1 composer install --no-dev --prefer-dist --optimize-autoloader --no-interaction
 
 echo "==> [4/6] Jalankan migrasi database (bila ada yang baru)"
-php artisan migrate --force
+#php artisan migrate --force
 
 echo "==> [5/6] Bersihkan cache (config, route, view, cache)"
 php artisan config:clear
